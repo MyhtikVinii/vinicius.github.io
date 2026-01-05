@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link href="https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Beginner:wght@400..700&display=swap"
+        rel="stylesheet">
+        <link rel="icon" type="image/x-icon" href="Imagens/logo.png">
+    <link rel="stylesheet" href="CSS/style.css">
+    <style>
+        #benu{
+            display: none;
+        }
+        @media (min-width:1048px){
+            #benu{
+                display: flex;
+            }
+            .secquemsomos{
+                display: flex;
+            }
+            h1{
+                margin-top: 5%;
+            }
+        }
+    </style>
+    <title>CONFEITIÇO - A padaria magica!</title>
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <img src="Imagens/logonav.png" alt="CONFEITIÇO" class="imglogo"></a>
+        <nav id="benu" class="benu">
+            <ul class="btnsnav">
+                <li><a href="index.html" class="anav">Home</a></li>
+                <li><a href="quemsomos.html" class="anav">Quem Somos</a></li>
+                <li><a href="cardapio.html" class="anav">Cardapio</a></li>
+                <li><a href="lojas.html" class="anav">Lojas</a></li>
+                <li><a href="encomendas.html" class="anav">Encomendas</a></li>
+            </ul>
+        </nav>
+        <span class="material-symbols-outlined" id="menu" onclick="tirarfechar()">
+            menu
+        </span>
+        <span class="material-symbols-outlined" id="fecha" onclick="tirarfechaar()">
+            close
+        </span>
+
+    </header>
+    <main>
+        <h1 class="fontespecial titulo">Quem Somos!</h1>
+        <section class="secquemsomos">
+            <img src="Imagens/fundadoras_a(1).jpg" alt="Nossas fundadoras =D" class="imagem400px imgquemsomo">
+            <p class="txtquemsomos ">A Confeitaria Confeitiço nasceu em 1970, fruto do sonho e da paixão de duas irmãs, Julia Linnest e
+                Sabrina Linnest. Desde o início, elas trouxeram a elegância e a sofisticação da confeitaria francesa
+                para cada criação, encantando paladares e corações. <br><br>
+
+                Com dedicação e talento, Julia e Sabrina transformaram ingredientes simples em verdadeiras obras de
+                arte. Cada doce, bolo e sobremesa é preparado com o mesmo cuidado e amor que elas colocaram desde o
+                primeiro dia. <br><br>
+
+                Hoje, a Confeitaria Confeitiço continua a tradição, mantendo viva a essência da confeitaria francesa e
+                inovando com toques modernos. Nossa missão é proporcionar momentos mágicos e inesquecíveis a cada
+                cliente que entra em nossa loja. <br><br>
+
+                Venha nos visitar e descubra o sabor da magia em cada mordida! 🍰✨
+            </p>
+        </section>
+    </main>
+    <footer>
+        <div class="redes">
+            <a href=""><img src="Imagens/facebook-13.png" alt="facebook" class="tamanho tiramargin"></a>
+            <a href=""> <img src="Imagens/instapreto.png" alt="Instagram" class="tamanho"></a>
+            <a href=""><img src="Imagens/whats.png" alt="" class="whats tamanho"></a>
+                </div>
+        <p class="pfooter">©Copyright CONFEITIÇO LTDA. Todos os diretos e imagens são de dominio de seus respectivos autores.</p>
+            
+    </footer>
+    <script src="JS/script.js"></script>
+</body>
+
+</html>

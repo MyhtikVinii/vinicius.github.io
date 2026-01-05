@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link href="https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Beginner:wght@400..700&display=swap"
+        rel="stylesheet">
+        <link rel="icon" type="image/x-icon" href="Imagens/logo.png">
+    <link rel="stylesheet" href="CSS/style.css">
+<style>
+    #benu{
+        display: none;
+    }
+    @media (min-width:1048px){
+            #benu{
+                display: flex;
+            }
+        }
+</style>
+
+    <title>CONFEITIÇO - A padaria magica!</title>
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="Imagens/logonav.png" alt="CONFEITIÇO" class="imglogo"></a>    <nav id="benu">
+            <ul class="btnsnav">
+                <li><a href="index.html" class="anav">Home</a></li>
+                <li><a href="quemsomos.html" class="anav">Quem Somos</a></li>
+                <li><a href="cardapio.html" class="anav">Cardapio</a></li>
+                <li><a href="lojas.html" class="anav">Lojas</a></li>
+                <li><a href="encomendas.html" class="anav">Encomendas</a></li>
+            </ul>
+        </nav>
+        <span class="material-symbols-outlined" id="menu" onclick="tirarfechar()">
+            menu
+        </span>
+        <span class="material-symbols-outlined" id="fecha" onclick="tirarfechaar()">
+            close
+        </span>
+    </header>
+    <main>
+        <h1 class="fontespecial titulo">Encomendas</h1>
+
+        <section class="secencomendas">
+            <img src="Imagens/preparo.jpg" alt="Preparo" class="imagem400px">
+            <p class="txtencomendas">Faça sua reserva diretamente pelo Whatsapp: (11) 9999-1234
+                <br><br>
+                Ou se preferir, envie-nos um e-mail: encomendas@confeitico.com.br <br><br>
+                
+                (Formulário opcional: nome, telefone, email)</p>
+
+        </section>
+
+    </main>
+    <footer>
+        <div class="redes">
+            <a href=""><img src="Imagens/facebook-13.png" alt="facebook" class="tamanho tiramargin"></a>
+           <a href=""> <img src="Imagens/instapreto.png" alt="Instagram" class="tamanho"></a>
+           <a href=""><img src="Imagens/whats.png" alt="" class="whats tamanho"></a>
+        </div>
+        <p class="pfooter">©Copyright CONFEITIÇO LTDA. Todos os diretos e imagens são de dominio de seus respectivos autores.</p>
+            
+    </footer>
+    <script src="JS/script.js"></script>
+</body>
+</html>

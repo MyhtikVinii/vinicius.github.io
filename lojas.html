@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="icon" type="image/x-icon" href="Imagens/logo.png">
+    <title>CONFEITIÇO - A padaria magica!</title>
+    <style>
+        #benu {
+            display: none;
+        }
+
+        @media (min-width:1048px) {
+            #benu {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <img src="Imagens/logonav.png" alt="CONFEITIÇO" class="imglogo"></a>        <nav>
+            <ul class="btnsnav" id="benu">
+                <li><a href="index.html" class="anav">Home</a></li>
+                <li><a href="quemsomos.html" class="anav">Quem Somos</a></li>
+                <li><a href="cardapio.html" class="anav">Cardapio</a></li>
+                <li><a href="lojas.html" class="anav">Lojas</a></li>
+                <li><a href="encomendas.html" class="anav">Encomendas</a></li>
+            </ul>
+            <span class="material-symbols-outlined" id="menu" onclick="tirarfechar()">
+                menu
+            </span>
+            <span class="material-symbols-outlined" id="fecha" onclick="tirarfechaar()">
+                close
+            </span>
+        </nav>
+
+    </header>
+    <main>
+        <h1 class="titulo fontespecial">Nossas lojas</h1>
+        <section class="mapslojas">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.621062420408!2d-46.86840432388215!3d-23.510154678835136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cf03d48db7f701%3A0x3a91ff7fad2c2391!2sSENAI%20Barueri!5e0!3m2!1spt-BR!2sbr!4v1723920022622!5m2!1spt-BR!2sbr"
+                width="400px" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" id="maps"></iframe>
+        </section>  
+        <section class="seclojas2" onclick="mudarmapal1(), topo()" id="loja1">
+            <img src="Imagens/loja_a.jpg" alt="Loja Vila das Flores" class="imagem400px">
+            <h3 class="titulolojas">Loja Vila das Flores - SP</h3>
+            <p class="centralizado">
+                Endereço: Rua das Rosas, 123, Vila das Flores, São Paulo/SP
+<br>Telefone: (11) 5555-1234
+            </p>
+        </section>
+
+        <section class="seclojas2" onclick="mudarmapal2(), topo()" id="loja1">
+            <img src="Imagens/loja_b.jpg" alt="Loja Rua Encantada" class="imagem400px">
+            <h3 class="titulolojas">Loja Rua Encantada - RJ</h3>
+            <p class="centralizado">Endereço: Rua dos Sonhos, 456, Rua Encantada, Rio de Janeiro/RJ
+                <br>Telefone: (21) 9876-5432</p>
+        </section>
+
+        <section class="seclojas2" onclick="mudarmapal3(), topo()" id="loja1">
+            <img src="Imagens/loja_e.jpg" alt="Loja Praça dos Sabores" class="imagem400px">
+            <h3 class="titulolojas">Loja Praça dos Sabores - MG</h3>
+            <p class="centralizado">Endereço: Praça da Magia, 789, Praça dos Sabores, Belo Horizonte/MG
+               <br> Telefone: (31) 2468-1357</p>
+        </section>
+
+        <section class="seclojas2" onclick="mudarmapal4(), topo()" id="loja1">
+            <img src="Imagens/loja_f.jpg" alt="Loja Avenida dos doces" class="imagem400px">
+            <h3 class="titulolojas">Loja Avenida dos Doces - PR</h3>
+            <p class="centralizado">Endereço: Av. da Confeitaria, 1010, Avenida dos Doces, Curitiba/PR
+               <br> Telefone: (41) 3699-2468</p>
+        </section>
+
+    </main>
+    <footer>
+        <div class="redes">
+            <a href=""><img src="Imagens/facebook-13.png" alt="facebook" class="tamanho tiramargin"></a>
+           <a href=""> <img src="Imagens/instapreto.png" alt="Instagram" class="tamanho"></a>
+           <a href=""><img src="Imagens/whats.png" alt="" class="whats tamanho"></a>
+        </div>
+        <p class="pfooter">©Copyright CONFEITIÇO LTDA. Todos os diretos e imagens são de dominio de seus respectivos autores.</p>
+            
+    </footer>
+    <script src="JS/script.js"></script>
+</body>
+
+</html>

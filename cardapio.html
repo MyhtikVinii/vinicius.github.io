@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/x-icon" href="Imagens/logo.png">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>CONFEITIÇO - A padaria magica!</title>
+    <!-- Gambiarra para esconder os botoes -->
+    <style>
+        #benu {
+            display: none;
+        }
+        @media (min-width:1048px){
+            #benu{
+                display: flex;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <img src="Imagens/logonav.png" alt="CONFEITIÇO" class="imglogo"></a>       <nav id="benu">
+            <ul class="btnsnav">
+                <li><a href="index.html" class="anav">Home</a></li>
+                <li><a href="quemsomos.html" class="anav">Quem Somos</a></li>
+                <li><a href="cardapio.html" class="anav">Cardapio</a></li>
+                <li><a href="lojas.html" class="anav">Lojas</a></li>
+                <li><a href="encomendas.html" class="anav">Encomendas</a></li>
+            </ul>
+        </nav>
+        <span class="material-symbols-outlined" id="menu" onclick="tirarfechar()">
+            menu
+        </span>
+        <span class="material-symbols-outlined" id="fecha" onclick="tirarfechaar()">
+            close
+        </span>
+    </header>
+    <main>
+        <h1 class="titulo fontespecial">Cardapio</h1>
+        <section class="seccardapio">
+            <p>
+                O Doce Caminho da Criação: Nos Bastidores da Confeitaria Confeitiço <br><br>
+
+                Na Confeitaria Confeitiço, a magia não acontece apenas na vitrine repleta de delícias. Ela começa nos
+                bastidores, onde nossos confeiteiros dedicam-se com paixão e profissionalismo à arte de criar sabores
+                que encantam. <br><br>
+
+                Tudo começa com a inspiração. Nossos confeiteiros mergulham em livros antigos, viajam por diferentes
+                culturas e exploram os aromas e cores da natureza. Julia e Sabrina, as fundadoras, costumavam passar
+                horas na biblioteca da vila, estudando receitas clássicas e experimentando novas combinações. A
+                influência da confeitaria francesa sempre esteve presente, e eles aprenderam a valorizar a simplicidade
+                dos ingredientes de alta qualidade.
+
+            </p>
+            <div class="globalcardapio tiramargin">
+           <div class="cardscardapio">
+            <img src="Imagens/bolo-red-velvet-b.jpg" alt="Bolo Red Velvet"
+            class="ftscardapio">
+            <h3>Bolo Red Velvet</h3> <br>
+        <p class="txtalinhado txtcardapio">
+            Um clássico com camadas fofas de bolo vermelho, recheio de cream cheese e cobertura de buttercream.
+        </p>
+
+           </div>
+           <div class="cardscardapio" >
+            <img src="Imagens/torta-limao_c.jpg" alt="Torta de Limão"
+            class="ftscardapio">
+            <h3>Torta de Limão</h3> <br>
+        <p class="txtalinhado txtcardapio">
+            Massa de chocolate intenso, cobertura de ganache e raspas de chocolate belga.  </p>
+
+           </div>
+
+           <div class="cardscardapio">
+            <img src="Imagens/macarons-b.jpg" alt="Macaron de Framboesa"
+            class="ftscardapio">
+            <h3>Macaron de Framboesa</h3> <br>
+        <p class="txtalinhado txtcardapio">
+            Delicados biscoitos de amêndoa com recheio de framboesa.   </p>
+
+           </div>
+           
+        </div>
+        <div class="globalcardapio">
+            <div class="cardscardapio">
+             <img src="Imagens/brigadeiro.jpg" alt="Brigadeiro Gourmet"
+             class="ftscardapio">
+             <h3>Brigadeiro Gourmet</h3> <br>
+         <p class="txtalinhado txtcardapio">
+            O tradicional doce brasileiro, mas com um toque especial. Experimente o de pistache ou o de caramelo salgado   </p>
+ 
+            </div>
+            <div class="cardscardapio">
+             <img src="Imagens/bolo-cenoura.jpg" alt="Bolo de Cenoura com Brigadeiro"
+             class="ftscardapio">
+             <h3>Bolo de Cenoura com Brigadeiro</h3> <br>
+         <p class="txtalinhado txtcardapio">
+            Bolo de Cenoura com Brigadeiro   </p>
+ 
+            </div>
+ 
+            <div class="cardscardapio">
+             <img src="Imagens/torta-maca.jpg" alt="Torta de Maçã"
+             class="ftscardapio">
+             <h3>Torta de Maçã</h3> <br>
+         <p class="txtalinhado txtcardapio">
+            Massa amanteigada, maçãs caramelizadas e uma pitada de canela.  </p>
+ 
+            </div>
+            
+         </div>
+         <div class="globalcardapio">
+            <div class="cardscardapio">
+             <img src="Imagens/eclair_e.jpg" alt="Éclair de Baunilha"
+             class="ftscardapio">
+             <h3>Éclair de Baunilha</h3> <br>
+         <p class="txtalinhado txtcardapio">
+            Uma massa choux recheada com creme de baunilha e coberta com um delicado glacê. </p>
+            
+         </div>
+         </div>
+         <p class="pfinal">
+            A criação do cardápio é um processo meticuloso. Os confeiteiros se reúnem em torno de uma grande mesa, com lápis e papel, e começam a esboçar ideias. Eles debatem sobre texturas, equilíbrio de sabores e apresentação. Às vezes, uma única sobremesa passa por várias versões até atingir a perfeição. Eles testam, ajustam, provam e sorriem quando finalmente encontram a combinação mágica. <br><br>
+
+            Ser um confeiteiro na Confeitaria Confeitiço não é apenas sobre talento culinário. É sobre compromisso, dedicação e amor pelo ofício. Nossos confeiteiros estudaram nas melhores escolas de gastronomia, mas também aprenderam com a experiência e com os segredos de família. Eles trabalham com precisão, respeitando cada ingrediente e cada cliente que provará suas criações. O profissionalismo está no cuidado com os detalhes, na busca constante pela excelência e na alegria de ver os olhos dos clientes brilharem ao experimentar um doce feito com amor. <br><br>
+            
+            Assim, a Confeitaria Confeitiço continua a escrever sua história, página por página, com o toque mágico de seus confeiteiros. Venha nos visitar e faça parte dessa jornada doce! 🍰✨
+             
+         </p>
+        </section>
+
+    </main>
+    <footer>
+        <div class="redes">
+            <a href=""><img src="Imagens/facebook-13.png" alt="facebook" class="tamanho tiramargin"></a>
+           <a href=""> <img src="Imagens/instapreto.png" alt="Instagram" class="tamanho"></a>
+           <a href=""><img src="Imagens/whats.png" alt="" class="whats tamanho"></a>
+        </div>
+        <p class="pfooter">©Copyright CONFEITIÇO LTDA. Todos os diretos e imagens são de dominio de seus respectivos autores.</p>
+            
+    </footer>
+    <script src="JS/script.js"></script>
+</body>
+
+</html>
